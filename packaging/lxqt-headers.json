@@ -1,0 +1,27 @@
+{
+  "0.14.1": {
+    "ilxqtpanelplugin.h": "e401359d2c78d9356002c54f682d1868b36e43887a89abfec5069cf2c070883f",
+    "ilxqtpanel.h": "2222d686b6b6b7e3e7aaff0ad2cdddfdc0a8325f1d5067f7afc42eeebded382c",
+    "lxqtpanelglobals.h": "51e8794e4291b2e3bc6bfc68d2a8a5c0ea6be753410f03038968f5ffcdb35f3d"
+  },
+  "0.17.1": {
+    "ilxqtpanelplugin.h": "89383f57ed8ba3a09c4a357b3d0919475d109c053f7eb83190b95f7ba625067b",
+    "ilxqtpanel.h": "b5a3468c51a72b88c216152242cbfcf4c001040861ac2de295950e099f9220d1",
+    "lxqtpanelglobals.h": "51e8794e4291b2e3bc6bfc68d2a8a5c0ea6be753410f03038968f5ffcdb35f3d"
+  },
+  "1.4.0": {
+    "ilxqtpanelplugin.h": "89383f57ed8ba3a09c4a357b3d0919475d109c053f7eb83190b95f7ba625067b",
+    "ilxqtpanel.h": "b5a3468c51a72b88c216152242cbfcf4c001040861ac2de295950e099f9220d1",
+    "lxqtpanelglobals.h": "51e8794e4291b2e3bc6bfc68d2a8a5c0ea6be753410f03038968f5ffcdb35f3d"
+  },
+  "2.3.2": {
+    "ilxqtpanelplugin.h": "e52efb661af27823dc7e908776cb61c4ce367ad6c095b0b6673729fe78853419",
+    "ilxqtpanel.h": "405d7a40238fd8b91ce3db610d4066b826a9df8c1f97e55ea4cfe9a44e34a600",
+    "lxqtpanelglobals.h": "51e8794e4291b2e3bc6bfc68d2a8a5c0ea6be753410f03038968f5ffcdb35f3d"
+  },
+  "2.4.1": {
+    "ilxqtpanelplugin.h": "df0f3620da9ee9a91b99049fdda9d343e28a7a52b45738a47257ac2aa36dec7a",
+    "ilxqtpanel.h": "b69f25be68514901dcf39b84ac18ff8e52f7f42fe6af48a33e2be63aebb30510",
+    "lxqtpanelglobals.h": "0d903173f57d6306cbd2a1e8d56881eae83d5f5e508da5ef1197eba476d143e9"
+  }
+}

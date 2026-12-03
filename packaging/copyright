@@ -1,0 +1,26 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: Cafeta
+Upstream-Contact: Mihai Calin SIMION <simion.mihai.calin@gmail.com>
+Source: https://www.smcstylus.com
+Comment: The LXQt binary uses the upstream LXQt panel interface headers,
+ copyright 2012-2013 Razor/LXQt teams and authors Alexander Sokoloff and
+ Hong Jen Yee. These headers are licensed LGPL-2.1-or-later and downloaded
+ separately with pinned checksums; their original notices remain intact.
+ Sources: https://github.com/lxqt/lxqt-panel
+ The LGPL-2.1 text is available in /usr/share/common-licenses/LGPL-2.1.
+
+Files: *
+Copyright: 2026 Mihai Calin SIMION
+License: GPL-3+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, either version 3 of the License, or
+ (at your option) any later version.
+ .
+ This program is distributed in the hope that it will be useful,
+ but WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ GNU General Public License for more details.
+ .
+ On Debian systems, the complete text of the GNU General Public License
+ version 3 can be found in /usr/share/common-licenses/GPL-3.

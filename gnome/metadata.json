@@ -1,0 +1,9 @@
+{
+  "uuid": "keepawake@local",
+  "name": "Cafeta",
+  "description": "Keep awake with a timer, selected-duration checkmark and five languages.",
+  "version": 1,
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "settings-schema": "org.gnome.shell.extensions.cafeta",
+  "url": "https://www.smcstylus.com"
+}

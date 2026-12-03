@@ -1,0 +1,16 @@
+# Cafeta – LXQt panel plugin metadata.
+#
+# @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+# @copyright Copyright (c) 2026 Mihai Calin Simion
+# @license   GPL-3.0-or-later, see the LICENSE file
+# @link      https://github.com/smcstylus/cafeta
+[Desktop Entry]
+Type=Service
+ServiceTypes=LXQtPanel/Plugin
+Name=Cafeta
+Comment=Keep awake with a timer
+Comment[ro]=Menține calculatorul activ cu temporizator
+Comment[it]=Mantiene attivo il computer con un timer
+Comment[de]=Hält den Computer mit einem Timer wach
+Comment[fr]=Maintient l'ordinateur éveillé avec une minuterie
+Icon=cafeta

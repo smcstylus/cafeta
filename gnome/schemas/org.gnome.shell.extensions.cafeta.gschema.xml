@@ -1,0 +1,17 @@
+<!--
+ Cafeta – GNOME extension settings schema.
+
+ @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ @copyright Copyright (c) 2026 Mihai Calin Simion
+ @license   GPL-3.0-or-later, see the LICENSE file
+ @link      https://github.com/smcstylus/cafeta
+-->
+<schemalist>
+  <schema id="org.gnome.shell.extensions.cafeta" path="/org/gnome/shell/extensions/cafeta/">
+    <key name="language" type="s">
+      <default>''</default>
+      <summary>Menu language</summary>
+      <description>en, ro, it, de, fr; empty follows the desktop language.</description>
+    </key>
+  </schema>
+</schemalist>

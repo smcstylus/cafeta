@@ -1,0 +1,9 @@
+<!--
+ Cafeta – Qt resource manifest.
+
+ @author    Mihai Calin Simion <simion.mihai.calin@gmail.com> | https://smcstylus.com
+ @copyright Copyright (c) 2026 Mihai Calin Simion
+ @license   GPL-3.0-or-later, see the LICENSE file
+ @link      https://github.com/smcstylus/cafeta
+-->
+<RCC><qresource prefix="/cafeta"><file alias="messages.json">../messages.json</file></qresource></RCC>

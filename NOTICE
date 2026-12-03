@@ -1,0 +1,15 @@
+Cafeta
+Copyright (c) 2026 Mihai Calin Simion (SMCstylus, https://smcstylus.com)
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU
+General Public License as published by the Free Software Foundation, either version 3 of the License,
+or (at your option) any later version. It is distributed WITHOUT ANY WARRANTY; see LICENSE.
+
+The LXQt build downloads three unmodified public interface headers from the
+LXQt panel project, with version-pinned SHA-256 checksums. They are build
+inputs only and are not stored in this repository. Their copyright notices and
+LGPL-2.1-or-later license remain applicable:
+https://github.com/lxqt/lxqt-panel
+
+The ready-made packages dynamically use GNOME Shell, LXQt, Qt and systemd
+components supplied by the target distribution. Those components are not part
+of this source repository and retain their respective licenses.
